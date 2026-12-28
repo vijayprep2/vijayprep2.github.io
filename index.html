@@ -3,117 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b1c3b">
-  <meta name="description" content="Vijay Prep 2 — focused preparation for Sainik School, Navodaya, Simultala and Military School entrance examinations.">
-  <title>Vijay Prep 2 | Path to Success</title>
+  <meta name="theme-color" content="#e8f1ff">
+  <meta name="description" content="Vijay Prep 2 — learn, prepare and excel. View the latest notices, gallery and updates.">
+  <title>Vijay Prep 2 | Learn · Prepare · Excel</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="topline">
-    <div class="container top-inner">
-      <span>✦ Building confidence. Preparing future leaders.</span>
-      <a href="https://vijayprep.in/" target="_blank" rel="noopener">Visit Vijay Prep Official ↗</a>
-    </div>
-  </div>
-
   <header class="header">
     <div class="container nav-wrap">
       <a class="brand" href="#home" aria-label="Vijay Prep 2 home">
         <img src="assets/vijay-prep-logo-round.webp" alt="Vijay Prep logo">
-        <span><b>VIJAY PREP <em>2</em></b><small>PATH TO SUCCESS</small></span>
+        <span><b>Vijay Prep 2</b><small>LEARN · PREPARE · EXCEL</small></span>
       </a>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
         <a class="active" href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#exams">Exams</a>
-        <a href="#highlights">Highlights</a>
+        <a href="#notices">Notices</a>
         <a href="#gallery">Gallery</a>
         <a href="#contact">Contact</a>
-        <a class="nav-cta" href="https://vijayprep.in/" target="_blank" rel="noopener">Official Website <span>↗</span></a>
+        <a class="nav-cta" href="admin.html"><span aria-hidden="true">♙</span> Admin Login <b>→</b></a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero" id="home">
-      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="wave wave-one"></div><div class="wave wave-two"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> A CENTRE OF RESULT MAKERS</div>
-          <p class="hero-kicker">DISCIPLINE · DEDICATION · DIRECTION</p>
-          <h1>Your dream.<br><span>Our guidance.</span><br>Your success.</h1>
-          <p class="hero-desc">Focused preparation for Sainik School, Navodaya, Simultala and Military School entrance examinations.</p>
-          <div class="hero-actions">
-            <a class="btn btn-gold" href="https://vijayprep.in/" target="_blank" rel="noopener">Explore Vijay Prep <span>↗</span></a>
-            <a class="btn btn-glass" href="#exams">Explore our focus <span>↓</span></a>
-          </div>
-          <div class="hero-note"><span class="note-star">✦</span><span>Learn with purpose. Move forward with confidence.</span></div>
+          <div class="eyebrow">⭐ &nbsp; Learn · Prepare · Excel</div>
+          <h1>Welcome to<br><span>Vijay Prep 2</span></h1>
+          <p class="hero-desc">Your Success, Our Mission — Learn Today, Lead Tomorrow.</p>
+          <a class="btn btn-primary" href="#notices">Explore Notices <span>→</span></a>
         </div>
-        <div class="hero-visual">
-          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-          <div class="hero-logo-card">
-            <div class="logo-topline">THE VIJAY PREP IDENTITY</div>
-            <img src="assets/vijay-prep-logo-round.webp" alt="Vijay Prep emblem">
-            <div class="logo-caption">PATH TO SUCCESS</div>
+
+        <aside class="visitor-panel" aria-label="Website visitor statistics">
+          <div class="panel-heading">
+            <h2><span class="chart-mark">▮▮▮</span> Website Visitors</h2>
+            <span class="status-pill"><i></i> Tracking setup</span>
           </div>
-          <div class="floating-card card-top"><span class="mini-icon">✦</span><span><b>Focused learning</b><small>One goal at a time</small></span></div>
-          <div class="floating-card card-bottom"><span class="mini-icon gold-icon">★</span><span><b>Dream big</b><small>Prepare with purpose</small></span></div>
-          <div class="hero-number">VP<span>02</span></div>
-        </div>
+          <div class="visitor-stats">
+            <div class="stat-card"><span class="stat-icon">♟</span><div><small>Total Visitors</small><strong id="total-visitors">—</strong></div></div>
+            <div class="stat-card"><span class="stat-icon">▦</span><div><small>Today's Visitors</small><strong id="today-visitors">—</strong></div></div>
+            <div class="stat-card"><span class="stat-icon">◉</span><div><small>This Month</small><strong id="month-visitors">—</strong></div></div>
+          </div>
+          <div class="chart-area">
+            <div class="chart-labels"><span>Visitors</span><span>Connect analytics to display real data</span></div>
+            <div class="chart-placeholder"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <p class="panel-note">Visitor numbers will appear here after analytics is connected.</p>
+        </aside>
       </div>
-      <div class="hero-bottom-line"></div>
     </section>
 
-    <section class="quick-strip">
-      <div class="container quick-grid">
-        <div><span class="quick-symbol">01</span><span><b>Strong foundations</b><small>Build concepts with clarity</small></span></div>
-        <div><span class="quick-symbol">02</span><span><b>Focused preparation</b><small>Stay aligned with your goal</small></span></div>
-        <div><span class="quick-symbol">03</span><span><b>Confident progress</b><small>Practice and keep improving</small></span></div>
+    <section class="feature-section" id="notices">
+      <div class="container feature-grid">
+        <a class="feature-card" href="#notices"><span class="feature-icon blue">♢</span><span class="feature-copy"><b>Latest Notices</b><small>Check the latest updates and announcements.</small></span><span class="round-arrow">→</span></a>
+        <a class="feature-card" href="#gallery"><span class="feature-icon purple">▧</span><span class="feature-copy"><b>Gallery</b><small>Explore our gallery and moments.</small></span><span class="round-arrow">→</span></a>
+        <button class="feature-card share-card" id="share-website" type="button"><span class="feature-icon sky">↗</span><span class="feature-copy"><b>Share Website</b><small>Help others by sharing our website.</small></span><span class="round-arrow">→</span></button>
+        <a class="feature-card" href="#contact"><span class="feature-icon gold">✉</span><span class="feature-copy"><b>Contact Us</b><small>Get in touch with us for any query.</small></span><span class="round-arrow">→</span></a>
       </div>
     </section>
 
     <section class="section about-section" id="about">
       <div class="container about-grid">
         <div class="about-visual">
-          <div class="image-frame"><img src="assets/vijay-prep-logo-green.webp" alt="Vijay Prep green identity artwork"></div>
-          <div class="image-tag"><span>✦</span> A CENTRE OF RESULT MAKERS</div>
+          <div class="image-frame"><img src="assets/vijay-prep-logo-green.webp" alt="Vijay Prep identity artwork"></div>
+          <div class="image-tag">✦ &nbsp; A CENTRE OF RESULT MAKERS</div>
         </div>
         <div class="about-copy">
           <p class="section-label">ABOUT VIJAY PREP 2</p>
           <h2>A clear path<br>towards <span>your ambition.</span></h2>
-          <p class="body-copy">Every big achievement begins with a clear goal and consistent preparation. Vijay Prep is associated with guidance for students preparing for competitive school entrance examinations.</p>
-          <p class="body-copy">Explore the official Vijay Prep platform for institute information and important updates.</p>
+          <p>Every big achievement begins with a clear goal and consistent preparation. Vijay Prep is associated with guidance for students preparing for competitive school entrance examinations.</p>
+          <p>Explore the official Vijay Prep platform for institute information and important updates.</p>
           <a class="text-link" href="https://vijayprep.in/" target="_blank" rel="noopener">Discover Vijay Prep <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section exams-section" id="exams">
-      <div class="container">
-        <div class="section-heading centered">
-          <p class="section-label">OUR PREPARATION FOCUS</p>
-          <h2>Prepare for the <span>next milestone.</span></h2>
-          <p class="body-copy">Explore the entrance examinations highlighted by Vijay Prep.</p>
-        </div>
-        <div class="exam-grid">
-          <article class="exam-card"><div class="exam-index">01 / SCHOOL ENTRANCE</div><div class="exam-icon">✧</div><h3>Navodaya Vidyalaya</h3><p>Focused preparation for Jawahar Navodaya Vidyalaya entrance examinations.</p><a href="https://vijayprep.in/" target="_blank" rel="noopener">Explore resources <span>↗</span></a></article>
-          <article class="exam-card featured"><div class="exam-index">02 / DEFENCE SCHOOLS</div><div class="exam-icon">✦</div><h3>Sainik School</h3><p>Focused preparation for the All India Sainik Schools Entrance Examination (AISSEE).</p><a href="https://vijayprep.in/" target="_blank" rel="noopener">Explore resources <span>↗</span></a></article>
-          <article class="exam-card"><div class="exam-index">03 / RESIDENTIAL SCHOOL</div><div class="exam-icon">◇</div><h3>Simultala & RMS</h3><p>Discover information about Simultala and Military School entrance preparation.</p><a href="https://vijayprep.in/" target="_blank" rel="noopener">Explore resources <span>↗</span></a></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="feature-band" id="highlights">
-      <div class="container feature-inner">
-        <div><p class="section-label light-label">THE VIJAY PREP APPROACH</p><h2>Make every<br>study session count.</h2></div>
-        <div class="feature-list">
-          <div><span>01</span><p><b>Practice with purpose</b><small>Use practice resources to strengthen understanding.</small></p></div>
-          <div><span>02</span><p><b>Stay informed</b><small>Keep up with important examination updates.</small></p></div>
-          <div><span>03</span><p><b>Keep moving forward</b><small>Build a steady, confident preparation routine.</small></p></div>
         </div>
       </div>
     </section>
@@ -123,7 +90,7 @@
         <div class="section-heading">
           <p class="section-label">OUR IDENTITY</p>
           <h2>One name. <span>One purpose.</span></h2>
-          <p class="body-copy">The Vijay Prep identity, represented through the original artwork you provided.</p>
+          <p>Some moments and visual identities from Vijay Prep.</p>
         </div>
         <div class="gallery-grid">
           <figure class="gallery-item gallery-large"><img src="assets/vijay-prep-logo-round.webp" alt="Vijay Prep round blue and gold logo"><figcaption>Vijay Prep · Blue & Gold</figcaption></figure>
@@ -133,26 +100,27 @@
       </div>
     </section>
 
-    <section class="visit-section">
-      <div class="container visit-card">
-        <div><p class="section-label light-label">CONTINUE YOUR JOURNEY</p><h2>Explore the official<br>Vijay Prep website.</h2><p>Visit the official platform for institute information and important announcements.</p></div>
-        <a class="btn btn-gold btn-large" href="https://vijayprep.in/" target="_blank" rel="noopener">Visit vijayprep.in <span>↗</span></a>
+    <section class="subscribe-section">
+      <div class="container subscribe-card">
+        <div class="subscribe-intro"><span class="subscribe-icon">♧</span><div><h2>Stay Updated</h2><p>Subscribe to get the latest notices and updates.</p></div></div>
+        <form class="subscribe-form" id="subscribe-form">
+          <label class="sr-only" for="subscriber-email">Email address</label>
+          <input id="subscriber-email" type="email" placeholder="Enter your email address" required>
+          <button class="btn btn-primary" type="submit">Subscribe <span>➤</span></button>
+        </form>
+        <div class="follow-us" id="contact">
+          <b>Follow Us</b>
+          <div class="social-links">
+            <a class="social telegram" href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">➤</a>
+            <a class="social facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          </div>
+          <small class="social-hint">Add your official page links</small>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer id="contact">
-    <div class="container footer-main">
-      <div class="footer-brand">
-        <a class="brand brand-footer" href="#home"><img src="assets/vijay-prep-logo-round.webp" alt=""><span><b>VIJAY PREP <em>2</em></b><small>PATH TO SUCCESS</small></span></a>
-        <p>Focused learning. Clear direction. Confident preparation.</p>
-      </div>
-      <div class="footer-links"><b>Explore</b><a href="#about">About</a><a href="#exams">Examinations</a><a href="#highlights">Highlights</a><a href="#gallery">Gallery</a></div>
-      <div class="footer-links"><b>Official platform</b><a href="https://vijayprep.in/" target="_blank" rel="noopener">Vijay Prep website ↗</a></div>
-      <div class="footer-contact"><b>Get in touch</b><p>For official information and enquiries, visit the Vijay Prep platform.</p><a href="https://vijayprep.in/" target="_blank" rel="noopener">vijayprep.in ↗</a></div>
-    </div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> Vijay Prep 2. All rights reserved.</span><span>Designed with purpose <i>✦</i></span></div>
-  </footer>
+  <footer><div class="container footer-bottom"><span>© <span id="year"></span> Vijay Prep 2. All Rights Reserved.</span><span>Designed with purpose <i>✦</i></span></div></footer>
   <script src="script.js"></script>
 </body>
 </html>

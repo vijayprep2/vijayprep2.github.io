@@ -1,21 +1,22 @@
-VIJAY PREP 2 WEBSITE
-====================
-
-Preview:
-- Open index.html in a modern browser.
+VIJAY PREP 2 — UPDATED HOMEPAGE
+================================
 
 Included:
-- Responsive homepage for desktop and mobile.
-- Original three Vijay Prep logo images supplied in the chat.
-- Premium navy, gold and ivory visual theme.
-- Navigation, exam focus cards, highlights, gallery and footer.
-- Buttons link to https://vijayprep.in/ in a new tab.
+- Soft pastel blue single-colour homepage theme with rounded premium cards.
+- Navigation: Home, About, Notices, Gallery, Contact.
+- Admin Login button (placeholder page only; secure authentication is not connected).
+- Visitor statistics panel layout (real counts are not connected yet).
+- Telegram and Facebook social icons (replace the generic URLs with your official page links).
+- Responsive layout for desktop and mobile.
+- Existing supplied logo assets preserved.
 
-To publish:
-1. Upload index.html, style.css, script.js and the assets folder to your web hosting.
-2. Keep the folder structure unchanged.
-3. Connect your domain through your hosting provider.
+IMPORTANT SETUP NOTES
+---------------------
+1. Upload index.html, style.css, script.js, admin.html and the assets folder to the root of your GitHub Pages repository.
+2. The Admin Login page is currently a safe placeholder. GitHub Pages is static hosting and cannot securely authenticate admins or save notices/photos. A backend such as Supabase or Firebase is needed for real admin login and content editing.
+3. Visitor counts are placeholders until an analytics service is connected. Do not display made-up visitor totals as real statistics.
+4. Replace https://t.me/ and https://www.facebook.com/ in index.html with your official Telegram channel and Facebook page URLs.
+5. The subscribe form is also a visual placeholder; connect an email service before collecting email addresses.
 
-Note:
-This is a front-end website template. Student login, live tests, admissions forms,
-This is a front-end informational website template with no online testing feature.
+Preview:
+Open index.html in a browser.
